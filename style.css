@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #a6dbdb;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor {
+    width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+#encabezado {
+    background-color: #004ac1;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+.seccion {
+    margin: 20px 0;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.resaltado {
+    color: #d35400;
+    font-weight: bold;
+}
+
+#razones ul {
+    padding-left: 20px;
+    color: #333;
+}
+
+#tabla-pasos {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tabla-pasos th, #tabla-pasos td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+
+#tabla-pasos th {
+    background-color: #2e70da;
+    color: white;
+}
+
+#imagen img {
+    display: block;
+    margin: 10px auto;
+    border: 3px solid #1b3b6f;
+    padding: 4px;
+}
